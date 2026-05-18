@@ -1,0 +1,13 @@
+matplotlib
+numpy 
+transformers
+pillow
+qwen-vl-utils[decord]==0.0.8
+gradio
+sentence-transformers
+TTS
+torch
+torchvision
+faiss-cpu
+edge-tts
+accelerate
